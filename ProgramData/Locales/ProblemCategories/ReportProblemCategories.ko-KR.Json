@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "성능 문제",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "느리게 느껴짐"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "앱을 플레이하는 동안 멈춰버림"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "응답 없음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "기타 다른 문제"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "앱관련 문제",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "앱 충돌"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "B검은 화면"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "앱 플레이가 느리게 느껴짐"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "다운로드 할 수 없음"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "왜곡 된 그래픽"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "키보드 컨트롤이 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "플레이 스토어에서 앱을 찾을 수 없음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "내 장치와 호환되지 않음"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "로그인 문제"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "소리 없음 / 오디오 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "기타 다른 문제"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "블루스택 시작 실패",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "엔진이 시작되지 않습니다라고 메세지 뜸"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "기타 다른 문제"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "구글 로그인 문제",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "구글 서버와의 통신 문제"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "로그인 할 수 없음팝업 표시"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "왜곡 된 그래픽"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "기타 다른 문제"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "기타",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "키보드가 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "마우스가 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "카메라가 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "소리 없음 / 오디오 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "위치 / GPS 지정이 작동하지 않음"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "네트워크 관련 문제"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "게임 패드 관련"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "기타 다른 문제"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "性能問題",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "感覺延遲或遲緩"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "在玩遊戲時畫面卡住"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "無任何反應"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "任何其他問題"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "與應用程式(遊戲)相關的問題",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "應用程式(遊戲) 閃退"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "黑畫面"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "應用程式(遊戲)玩起來感覺延遲或遲緩"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "無法下載"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "扭曲的圖形"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "鍵盤控制(快捷鍵)無法正常使用"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "在Google play商店無法搜尋到你要的應用程式(遊戲)"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "與我的設備不兼容"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "登入問題"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "沒有聲音/麥克風 等音效有問題"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "任何其他問題"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "Google 登入問題",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "與Google伺服器連接時出現問題"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "無法登錄彈窗警告"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "扭曲的圖形"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "任何其他問題"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom 無法啟動",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "顯示引擎無法啟動"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "任何其他問題"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "其他",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "鍵盤無法正常使用"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "滑鼠無法正常使用"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "視訊鏡頭無法正常使用"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "沒有聲音/麥克風 等音效有問題"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "無法找到位置/ GPS無法正常使用"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "網路相關問題"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "任何其他問題"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "遊戲手把相關"
+        }
+      ]
+    }
+  ]
+}

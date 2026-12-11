@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom fails to start",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "Says - Engine does not start"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "Google Login issue",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "Can not communicate with Google server"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "Being shown 'Couldn't sign in' popup"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "Distorted graphics"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "App-related Issue",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "App crash"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "Black screen"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "App play feels slow"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "Unable to download"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "Distorted graphics"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "Keyboard contols not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "App not found on Play store"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "Incompatible with my device"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "Cannot login"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "No Sound/Audio not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "Performance issue",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "Feels slow"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "Freezes while playing apps"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "Not responding"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "Some other issue",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "Keyboard not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "Mouse not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "Camera not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "No Sound/Audio not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "Unable to locate postition/GPS not working"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "Network Related"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "Gamepad Related"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Other"
+        }
+      ]
+    }
+  ]
+}

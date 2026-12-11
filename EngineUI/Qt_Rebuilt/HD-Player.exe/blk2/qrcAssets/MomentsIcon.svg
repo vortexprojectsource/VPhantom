@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="4.66618" y="19.6664" width="38.6667" height="20.6667" fill="#F4F0FF" stroke="#F4F0FF" stroke-width="3.33334"/>
+<path d="M24.0005 22.5L25.6844 27.6824H31.1334L26.725 30.8853L28.4089 36.0677L24.0005 32.8648L19.5921 36.0677L21.276 30.8853L16.8676 27.6824H22.3166L24.0005 22.5Z" fill="#7C3AED"/>
+<path d="M4.51293 16.8445L3.45771 11.2568L41.9893 5.26395L43.0445 10.8517L4.51293 16.8445Z" fill="#F4F0FF" stroke="#F4F0FF" stroke-width="3.33334"/>
+<mask id="mask0_1453_2865" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="3" width="45" height="16">
+<path d="M4.51293 16.8445L3.45771 11.2568L41.9893 5.26395L43.0445 10.8517L4.51293 16.8445Z" fill="#A79EC0" stroke="#A79EC0" stroke-width="3.33334"/>
+</mask>
+<g mask="url(#mask0_1453_2865)">
+<line x1="6.38554" y1="7.05952" x2="18.3856" y2="19.0595" stroke="#7C3AED" stroke-width="3.33334"/>
+<line x1="14.4178" y1="5.55977" x2="26.4178" y2="17.5598" stroke="#7C3AED" stroke-width="3.33334"/>
+<line x1="22.45" y1="4.06001" x2="34.45" y2="16.06" stroke="#7C3AED" stroke-width="3.33334"/>
+<path d="M31.8103 3.95825L43.8095 15.9589" stroke="#7C3AED" stroke-width="3.33334"/>
+</g>
+</svg>

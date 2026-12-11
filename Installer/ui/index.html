@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VPhantom Installer</title>
+  <link rel="stylesheet" href="https://vphantom.local/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Subtle ambient wallpaper backdrop (revealed cleanly after splash outro) -->
+    <div id="backdrop" class="backdrop"></div>
+    <div class="scrim"></div>
+
+    <!-- Minimal frameless window chrome -->
+    <header class="titlebar" id="dragZone">
+      <div class="titlebar-brand" id="titleBrand">
+        <img src="https://vphantom.local/logo.png" alt="VPhantom" class="title-logo" />
+        <span class="title-name">VPhantom</span>
+      </div>
+      <div class="titlebar-actions">
+        <button class="win-btn" id="btnMin" title="Minimize" aria-label="Minimize">
+          <svg width="12" height="12" viewBox="0 0 12 12"><line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </button>
+        <button class="win-btn win-close" id="btnClose" title="Close" aria-label="Close">
+          <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2.5 2.5L9.5 9.5M9.5 2.5L2.5 9.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Phase 1: Extraction Splash (vp-logo-masuk -> freeze -> vp-logo-keluar) -->
+    <section id="splashStage" class="stage stage-splash is-active">
+      <div class="splash-aura"></div>
+      <div class="video-frame">
+        <video id="vidMasuk" class="logo-vid is-visible" muted playsinline preload="auto" src="https://vphantom.local/vp-logo-masuk.webm"></video>
+        <video id="vidKeluar" class="logo-vid" muted playsinline preload="auto" src="https://vphantom.local/vp-logo-keluar.webm"></video>
+      </div>
+      <div class="splash-status">
+        <div class="hairline-track">
+          <div id="extractFill" class="hairline-fill"></div>
+        </div>
+        <p id="extractLabel" class="splash-label">Extracting VPhantom package...</p>
+      </div>
+    </section>
+
+    <!-- Phase 2: Main Installer Interface -->
+    <main id="installerStage" class="stage stage-main">
+      <div class="panel">
+        <!-- View 1: Setup -->
+        <div id="viewSetup" class="view is-active">
+          <div class="brand-header anim-item" style="--d:0">
+            <img src="https://vphantom.local/logo.png" alt="VPhantom" class="brand-mark" />
+            <div class="brand-meta">
+              <div class="brand-title-row">
+                <h1>VPhantom</h1>
+                <span class="pill-ver">v1.0.0</span>
+              </div>
+              <p class="subtitle">Clean Android runtime crafted for low-latency desktop play.</p>
+            </div>
+          </div>
+
+          <div class="field-group anim-item" style="--d:1">
+            <label class="field-label">Android Runtime</label>
+            <div id="runtimeList" class="runtime-grid"></div>
+          </div>
+
+          <div class="field-group anim-item" style="--d:2">
+            <div class="label-row">
+              <label class="field-label">Install Location</label>
+              <span id="freeSpaceLabel" class="space-hint">Calculating...</span>
+            </div>
+            <div class="path-box">
+              <span id="installPathText" class="path-text">...</span>
+              <button id="btnBrowse" class="btn-ghost" type="button">Change</button>
+            </div>
+          </div>
+
+          <div class="toggle-row anim-item" style="--d:3">
+            <span class="toggle-copy">Create desktop shortcut</span>
+            <button id="toggleShortcut" class="switch is-on" type="button" role="switch" aria-checked="true">
+              <span class="switch-thumb"></span>
+            </button>
+          </div>
+
+          <div class="actions-row anim-item" style="--d:4">
+            <button id="btnInstall" class="btn-primary" type="button">
+              <span>Install VPhantom</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- View 2: Installing / Uninstalling Progress -->
+        <div id="viewProgress" class="view">
+          <div class="progress-hero">
+            <div class="logo-ring">
+              <img src="https://vphantom.local/logo.png" alt="VPhantom" class="progress-logo" />
+            </div>
+            <h2 id="progressTitle">Installing VPhantom</h2>
+            <p id="installLabel" class="subtitle">Preparing environment...</p>
+          </div>
+
+          <div class="progress-block">
+            <div class="progress-meta">
+              <span class="progress-caption">Progress</span>
+              <span id="installPct" class="progress-pct">0%</span>
+            </div>
+            <div class="progress-track">
+              <div id="installFill" class="progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 3: Complete -->
+        <div id="viewDone" class="view">
+          <div class="done-hero">
+            <div class="check-circle">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path class="check-stroke" d="M7.5 14.5L12 19L20.5 9.5" stroke="#C084FC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h2 id="doneTitle">VPhantom is ready</h2>
+            <p id="donePathText" class="subtitle"></p>
+          </div>
+
+          <div class="done-actions">
+            <button id="btnLaunch" class="btn-primary" type="button">Launch VPhantom</button>
+            <button id="btnDoneClose" class="btn-secondary" type="button">Close</button>
+          </div>
+        </div>
+
+        <!-- View 4: Error -->
+        <div id="viewError" class="view">
+          <div class="done-hero">
+            <div class="error-circle">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <path d="M13 8V14M13 18H13.01" stroke="#F87171" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2>Installation stopped</h2>
+            <p id="errorText" class="subtitle"></p>
+          </div>
+
+          <div class="done-actions">
+            <button id="btnRetry" class="btn-primary" type="button">Try Again</button>
+            <button id="btnErrorClose" class="btn-secondary" type="button">Close</button>
+          </div>
+        </div>
+
+        <!-- View 5: Uninstall -->
+        <div id="viewUninstall" class="view">
+          <div class="brand-header">
+            <img src="https://vphantom.local/logo.png" alt="VPhantom" class="brand-mark" />
+            <div class="brand-meta">
+              <div class="brand-title-row">
+                <h1>Uninstall VPhantom</h1>
+              </div>
+              <p class="subtitle">Removes VPhantom binaries, Android data, hypervisor driver, and shortcuts.</p>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label">Installed Location</label>
+            <div class="path-box">
+              <span id="uninstallPathText" class="path-text">...</span>
+            </div>
+          </div>
+
+          <div class="done-actions">
+            <button id="btnConfirmUninstall" class="btn-danger" type="button">Uninstall VPhantom</button>
+            <button id="btnCancelUninstall" class="btn-secondary" type="button">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://vphantom.local/app.js"></script>
+</body>
+</html>

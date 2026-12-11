@@ -1,0 +1,73 @@
+# ==============================================================================
+# VPhantom Project (.gitignore)
+# Configured for clean GitHub repository hosting without hitting the 100 MB
+# per-file GitHub push limit. Ship VPhantom-Setup.exe via GitHub Releases.
+# ==============================================================================
+
+# ---- Build Artifacts & Toolchains ----
+VPhantomInstaller/build/
+dist/
+out/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.tlog
+*.idb
+*.lastbuildstate
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ---- Python / Node / IDE Caches ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+desktop.ini
+
+# ---- Temporary Files & Logs ----
+*.tmp
+*.bak
+*.orig
+*.log
+ProgramData/Logs/*
+ProgramData/Dumps/*
+!ProgramData/Logs/.gitkeep
+!ProgramData/Dumps/.gitkeep
+
+# ---- Android Intermediate Artifacts ----
+Android/VPhantomBench/classes/
+Android/VPhantomBench/aligned.apk
+Android/VPhantomBench/unaligned.apk
+Android/VPhantomBench/*.idsig
+
+# ---- Packaged / Oversized Binaries (>100 MB GitHub Limit) ----
+# Distribute prebuilt setup binaries via GitHub Releases or track with Git LFS.
+VPhantom-Setup.exe
+Installer/*.zip
+Installer/VPhantomInstaller.exe
+Images/Pie64.7z
+Images/Pie64/*.vhd
+Images/Pie64/*.vhdx
+Images/Pie64/*.vdi
+ProgramFiles/Qt6WebEngineCore.dll
+
+# Optional: uncomment below if you want a source/config-only repository without
+# precompiled native EXEs/DLLs (~290 MB total under ProgramFiles/ + CommonInstallUtils/):
+# ProgramFiles/*.exe
+# ProgramFiles/*.dll
+# ProgramFiles/*.sys
+# ProgramFiles/*.r0
+# CommonInstallUtils/*.exe
+# CommonInstallUtils/*.dll
+# *.apk

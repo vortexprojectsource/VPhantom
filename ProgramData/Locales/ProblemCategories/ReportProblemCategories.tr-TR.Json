@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom Başlatılamıyor",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "Motor çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Başka bir sorun"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "Google Giriş Sorunu",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "Google sunucusu ile iletişimde sorun"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "Oturum açılamadı - uyarısı"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "Bozuk grafikler"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Başka bir sorun"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "Performans Sorunu",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "Yavaşlık"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "Uygulama oynarken donuyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "Cevap vermiyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Başka bir sorun"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "Uygulama ile İlgili Sorun",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "Uygulama Çökmesi"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "Siyah Ekran"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "Uygulama Yavaş"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "İndirmek Mümkün Değil"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "Bozuk grafikler"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "Klavye kontrolleri çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "Uygulama Play Store'da bulunamadı"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "Cihazımla uyumlu değil"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "Giriş sorunu"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "Ses Yok/Ses Çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "Başka bir sorun"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "Diğerleri",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "Klavye çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "Mouse çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "Kamera çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "Ses Yok/Ses Çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "Konum bulunamadı / GPS çalışmıyor"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "Ağ ile ilgili sorun"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Başka bir sorun"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "Gamepad ile ilgili"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom startet nicht",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "Meldung 'Engine startet nicht'"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Anderes Problem"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "App-bezogenes Problem",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "App stürzt ab"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "Schwarzer Bildschirm"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "Download nicht möglich"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "App fühlt sich langsam an"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "Verzerrte Darstellung"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "Tastatursteuerung funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "Kann App im Google Play Store nicht finden"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "Mit meinem Gerät inkompatibel"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "Login Probleme"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "Kein Sound/Audio funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "Anderes Problem"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "Problem mit Google Login",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "Problem bei der Kommunikation mit den Google Servern"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "Popup-Fenster 'Anmeldung nicht möglich'"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "Verzerrte Darstellung"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Anderes Problem"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "Leistungsprobleme",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "Ist langsam"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "Hängt beim Spielen von Apps"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "Reagiert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Anderes Problem"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "Andere",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "Tastatur funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "Maus funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "Kamera funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "Kein Sound/Audio funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "Position nicht lokalisierbar/GPS funktioniert nicht"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "Probleme mit Netzwerk"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "Über das Gamepad"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Anderes Problem"
+        }
+      ]
+    }
+  ]
+}

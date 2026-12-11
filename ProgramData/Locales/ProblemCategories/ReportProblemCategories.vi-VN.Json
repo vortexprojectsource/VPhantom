@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "Vấn đề về hiệu năng",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "Cảm thấy chậm"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "Cảm thấy đơ khi đang chơi game"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "Không phản hồi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Các vấn đề khác"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "Vấn đề liên quan đến ứng dụng",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "Ứng dụng bị tắt"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "Màn hình đen"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "Ứng dụng cảm thấy bị chậm"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "Không thể tải"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "Hình ảnh bị méo"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "Điều khiển phím không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "Ứng dụng không tim thấy trên PlayStore"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "Không tương thích với thiết bị của tôi"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "Vấn đề đăng nhập"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "Không có Âm Thanh/ không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "Các vấn đề khác"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "Vấn đề về Google",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "Vấn đề giao tiếp với máy chủ Google"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "Gặp lỗi - Không thể đăng nhập"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "Hình ảnh bị méo"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Các vấn đề khác"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom gặp thất bại khi khởi động",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "Lỗi - Engine không thể khởi động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Các vấn đề khác"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "Các vấn dề khác",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "Bàn phím không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "Chuột không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "Camera không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "Không có Âm Thanh/ không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "Không thể định vị vị trí/ GPS không hoạt động"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "Các vấn đề liên quan đến mạng"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Các vấn đề khác"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "Gamepad liên quan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "MasalahAplikasiTerkait",
+      "value": "Masalah Terkait Aplikasi",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "App crash"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "Black screen"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppTerasaLambat",
+          "value": "App Terasa Lambat"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "Tidak bisa mendownload"
+        },
+        {
+          "showdropdown": "1",
+          "id": "GrafikTerdistorsi",
+          "value": "Grafik Terdistorsi"
+        },
+        {
+          "showdropdown": "1",
+          "id": "MasalahKeymapping",
+          "value": "Kontrol keyboard tidak bekerja"
+        },
+        {
+          "showdropdown": "0",
+          "id": "TidakDitemukanDiPlayStore",
+          "value": "App tidak ditemukan di Play store"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppTidakKompatibel",
+          "value": "Tidak Kompatibel dengan device saya"
+        },
+        {
+          "showdropdown": "1",
+          "id": "MasalahLoginApp",
+          "value": "Tidak Dapat Login"
+        },
+        {
+          "showdropdown": "1",
+          "id": "TidakAdaSuara",
+          "value": "Tidak ada suara/Audio tidak berfungsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahTerkaitAplikasiLainnya",
+          "value": "Lainnya"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Lainnya",
+      "value": "Masalah lainnya",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "MasalahKeyboard",
+          "value": "Keyboard tidak berfungsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahMouse",
+          "value": "Mouse tidak berfungsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "Masalah Kamera",
+          "value": "Kamera tidak berfungsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "TidakAdaSuara",
+          "value": "Tidak ada suara/Audio tidak berfungsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahGPS",
+          "value": "Tidak dapat menemukan posisi/GPS tidak berfungsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahTerkaitJaringan",
+          "value": "Terkait Jaringan"
+        },
+        {
+          "showdropdown": "0",
+          "id": "TerkaitGamepad",
+          "value": "Terkait Gamepad"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahLain",
+          "value": "Lainnya"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "masalahlogingoogle",
+      "value": "Masalah Login Google",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "Masalah koneksi dengan server Google",
+          "value": "Tidak bisa menyambung dengan server Google"
+        },
+        {
+          "showdropdown": "0",
+          "id": "TidakDapatSignIn",
+          "value": "Ditampilkan Pop Up 'Tidak dapat login'"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GrafikTerdistorsi",
+          "value": "Grafik Terdistorsi"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahLain",
+          "value": "Lainnya"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "MasalahPerforma",
+      "value": "Masalah Performa",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "TerasaLambat",
+          "value": "Terasa Lambat"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezeSaatMenjalankanApps",
+          "value": "Freeze Saat Menjalankan Apps"
+        },
+        {
+          "showdropdown": "0",
+          "id": "TidakMerespon",
+          "value": "Tidak Merespon"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahLain",
+          "value": "Lainnya"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "VPhantomGagalDijalankan",
+      "value": "VPhantom gagal dijalankan",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "MesinGagalUntukDijalankan",
+          "value": "Mesin Gagal Untuk Dijalankan"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MasalahLain",
+          "value": "Lainnya"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "Проблемы с приложениями",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": "Приложение вылетает"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "Черный экран"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": "Приложение недоступно для скачивания"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "Приложение медленно работает"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "Искаженная графика"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "Не работает управление клавиатурой"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "Приложение не найдено в Play Market"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "Приложение несовместимо с устройством"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "Проблема с авторизацией"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": "Нет звука"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "Другое"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom не запускается",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "Сообщение - Не запускается движок виртуализации"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Другое"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "Проблемы с входом в Google аккаунт",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "Проблема соединения с сервером Google"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": "Сообщение - Нельзя войти в"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": "Искаженная графика"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Другое"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "Проблемы с производительностью",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "Медленная работа эмулятора"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "Зависания и фризы во время игры"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "Эмулятор не отвечает"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Другое"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "Другое",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "Не работает клавиатура"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "Не работает мышь"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "Не работает камера"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "Нет звука"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "Невозможно определить местоположение / не работает GPS"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "Проблемы с сетью"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "Другое"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "Проблемы с геймпадом"
+        }
+      ]
+    }
+  ]
+}

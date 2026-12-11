@@ -1,0 +1,184 @@
+{
+  "category": [
+    {
+      "showdropdown": "0",
+      "id": "VPhantomFailsToStart",
+      "value": "VPhantom ไม่สามารถเริ่มทำงาน",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "EngineFailsToStart",
+          "value": "พบข้อความ - Engine does not start / เอนจิ้นไม่สตาร์ท"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "ปัญหาอืื่นๆ"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "PerformanceIssue",
+      "value": "ัญหาเรื่องประสิทธิภาพการใช้งาน",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "FeelsSlow",
+          "value": "รู้สึกว่าโปรแกรมทำงานช้า"
+        },
+        {
+          "showdropdown": "0",
+          "id": "FreezesWhilePlayingApps",
+          "value": "แอพค้างในระหว่างที่กำลังเล่นเกมหรือใช้งาน"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotResponding",
+          "value": "ไม่มีการตอบสนอง"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "ปัญหาอืื่นๆ"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "GoogleLoginIssue",
+      "value": "ปัญหาการล็อคอินด้วย Google",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "ProblemCommunicatingWithGoogleServer",
+          "value": "มีปัญหาในการสื่อสารกับเซิฟเวอร์ของ Google"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CouldNotSignIn",
+          "value": " เจอป๊อปอัพพร้อมข้อความ  - Couldn't sign in"
+        },
+        {
+          "showdropdown": "0",
+          "id": "DistortedGraphics",
+          "value": " การแสดงของกราฟฟิคไม่สมบูรณ์"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "ปัญหาอืื่นๆ"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "AppRelatedIssue",
+      "value": "ปัญหาเกี่ยวกับแอปพลิเคชั่น",
+      "subcategory": [
+        {
+          "showdropdown": "1",
+          "id": "AppCrash",
+          "value": " ไม่สามารถเปิดแอปพลิเคชั่นได้"
+        },
+        {
+          "showdropdown": "1",
+          "id": "BlackScreen",
+          "value": "จอดำ"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppPlayFeelsSlow",
+          "value": "แอปพลิเคชั่นมีการตอบสนองช้า / กระตุก"
+        },
+        {
+          "showdropdown": "0",
+          "id": "RPCError",
+          "value": " ไม่สามารถดาวน์โหลดได้"
+        },
+        {
+          "showdropdown": "1",
+          "id": "DistortedGraphics",
+          "value": "การแสดงของกราฟฟิคไม่สมบูรณ์"
+        },
+        {
+          "showdropdown": "1",
+          "id": "KeymappingIssue",
+          "value": "ไม่สามารถใช้คีย์บอร์ดในการควบคุมได้"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NotFoundOnPlayStore",
+          "value": "ไม่พบแอปพลิเคชั่บน Play Store"
+        },
+        {
+          "showdropdown": "0",
+          "id": "AppNotCompatible",
+          "value": "แอปพลิเคชั่นไม่รองรับกับอุปกรณ์"
+        },
+        {
+          "showdropdown": "1",
+          "id": "AppLoginIssue",
+          "value": "ปัญหาการล็อคอิน"
+        },
+        {
+          "showdropdown": "1",
+          "id": "NoSound",
+          "value": " ไม่มีเสียงจากแอปพลิเคชั่น"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherAppRelatedIssue",
+          "value": "ปัญหาอืื่นๆ"
+        }
+      ]
+    },
+    {
+      "showdropdown": "0",
+      "id": "Other",
+      "value": "อื่นๆ",
+      "subcategory": [
+        {
+          "showdropdown": "0",
+          "id": "KeyboardIssue",
+          "value": "ไม่สามารถใช้งานคีย์บอร์ดได้"
+        },
+        {
+          "showdropdown": "0",
+          "id": "MouseIssue",
+          "value": "ไม่สามารถใช้งานเมาส์ได้"
+        },
+        {
+          "showdropdown": "0",
+          "id": "CameraIssue",
+          "value": "ไม่สามารถใช้งานกล้องได้"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NoSound",
+          "value": "ไม่มีเสียงจากแอปพลิเคชั่น"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GPSIssue",
+          "value": "ไม่สามารถระบุตำแหน่งที่ตั้ง / ไม่สามารถใช้งาน GPS ได้"
+        },
+        {
+          "showdropdown": "0",
+          "id": "NetworkRelatedIssue",
+          "value": "ปัญหาเกี่ยวกับเน็ตเวิิร์ค"
+        },
+        {
+          "showdropdown": "0",
+          "id": "OtherIssue",
+          "value": "ปัญหาอืื่นๆ"
+        },
+        {
+          "showdropdown": "0",
+          "id": "GamepadRelated",
+          "value": "เกี่ยวข้องกับ เกมแพด"
+        }
+      ]
+    }
+  ]
+}

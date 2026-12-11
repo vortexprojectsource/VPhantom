@@ -1,0 +1,13 @@
+<svg width="176" height="48" viewBox="0 0 176 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="vp_gv" x1="0" y1="613" x2="694" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#4A1BF5"/><stop offset="55%" stop-color="#762DF8"/><stop offset="100%" stop-color="#BA4CFF"/>
+</linearGradient>
+<linearGradient id="vp_gp" x1="439" y1="613" x2="1024" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#3C16F6"/><stop offset="55%" stop-color="#7D30FA"/><stop offset="100%" stop-color="#BD50FF"/>
+</linearGradient>
+</defs>
+<g transform="translate(4.80,6.72) scale(0.05638)"><path d="M694 0H815C930 0 1022 92.5 1022 206.5C1022 320.5 930 413 815 413H682L570 612H439L614 297H815C865 297 905.5 256.5 905.5 206.5C905.5 156.5 865 116 815 116H628L694 0Z" fill="url(#vp_gp)"/>
+<path d="M0 0H130L346 382L564 0H694L346 613L0 0Z" fill="url(#vp_gv)"/></g>
+<text x="66.0" y="31.7" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="18.5" letter-spacing="0.3">VPhantom</text>
+</svg>
